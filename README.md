@@ -4,6 +4,8 @@
 
 Technical briefs at **[cxharness.site](https://cxharness.site)** · Videos on **[YouTube (@cxharness)](https://www.youtube.com/@cxharness)**
 
+*Personal projects; views are my own.*
+
 ---
 
 ### What I'm Building
