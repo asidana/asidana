@@ -2,7 +2,7 @@
 
 **AI & CX Systems Architect** — building open-source regression testing for AI agents, voice-AI systems, and practical architecture tooling.
 
-Technical briefs at **[cxharness.site](https://cxharness.site)** · Videos on **[YouTube (@cxharness)](https://www.youtube.com/@cxharness)**
+**[LinkedIn](https://www.linkedin.com/in/ashutosh-sidana)** · **[cxharness.site](https://cxharness.site)** · **[YouTube (@cxharness)](https://www.youtube.com/@cxharness)**
 
 *Personal projects; views are my own.*
 
