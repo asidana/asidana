@@ -10,10 +10,8 @@ Technical briefs at **[cxharness.site](https://cxharness.site)** · Videos on **
 
 - **[atif-meta](https://github.com/asidana/atif-meta)** *(MIT · Python · [PyPI](https://pypi.org/project/atif-meta/))* — Zero-dependency CLI for **agent regression testing & metamorphic testing of AI agent trajectories** (`ATIF v2.0 / v1.x`, `OpenInference/OTLP`, `LangGraph` via NeMo Relay, experimental `GECX` BigQuery exports). Catches duplicate side effects, retry loops, unexpected human escalations, subagent fan-out, and cache collapse without an LLM judge.
   ```bash
-  uvx atif-meta@0.3.0 --version
+  uvx atif-meta@0.4.0 --version
   ```
-- **[cx-designer](https://github.com/asidana/cx-designer)** *(MIT · TypeScript)* — Embeddable drag-and-drop visual flow canvas purpose-built for AI voice & customer-experience agents.
-- **[learning-plan](https://github.com/asidana/learning-plan)** — 28 architecture & research notes spanning multi-layer agent evals, streaming RAG voice latency, FreeSWITCH telephony, and cloud workflows.
 
 ### Focus Areas
 
